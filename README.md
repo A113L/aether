@@ -4,6 +4,10 @@
 
 ---
 
+**Important:** To use the latest bug-fixed version of Aether, download and install the updated RULEOPS release from the [official RULEOPS GitHub repository](https://github.com/A113L/RULEOPS). The fixes include accurate GPU kernel-time measurements, synchronized live progress reporting, corrected completion status, and improved log handling.
+
+---
+
 ## Overview
 
 **Aether** (`aether.py`) is a high-performance benchmarking and analysis tool for [Hashcat](https://hashcat.net/hashcat/) rule files. It executes rules against a test word corpus on the GPU via **OpenCL**, measures execution time with statistical precision, ranks rules by performance, and produces publication-quality visualizations — inspired by the Michelson-Morley precision measurement methodology.
